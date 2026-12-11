@@ -36,8 +36,8 @@ WebサービスやSaaS領域を中心に、エンジニア、CTO、COOとして�
 [公立諏訪東京理科大学](https://www.sus.ac.jp/){:target="_blank" rel="noopener noreferrer"} [地域連携研究開発機構](https://www.sus.ac.jp/academics/research/){:target="_blank" rel="noopener noreferrer"} 新規事業創出・アントレプレナーシップ研究部門 特任准教授（機構客員）（現任）
 
 ### 2025-2026
-[株式会社U-ZERO](https://www.u-zero.com/){:target="_blank" rel="noopener noreferrer"} エンジニアリングアドバイザー（技術顧問）\
-[株式会社U-ZERO](https://www.u-zero.com/){:target="_blank" rel="noopener noreferrer"} CTO エンジニアリング本部 本部長
+HR Tech企業 エンジニアリングアドバイザー（技術顧問）\
+HR Tech企業 CTO エンジニアリング本部 本部長
 
 ## 連絡先, SNS
 
